@@ -1,0 +1,6 @@
+{
+  "name": "Five Flavours Cafe — Mansarovar, Jaipur",
+  "description": "Cozy, calm neighbourhood café & kitchen in Mansarovar, Jaipur serving Paneer Steak Bowls, Cranberry Espresso, Lebanese Falafel Wraps, and artisan comfort bites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

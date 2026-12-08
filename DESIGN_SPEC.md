@@ -1,4 +1,4 @@
-# Design Specification — Five Flavours Cafe (Adapted from Kanchipuram Kaapi)
+# Design Specification — Five Flavours Cafe 
 
 ## 1. Layout & Section Architecture
 - **Max-width container**: `1260px` centered with `24px` horizontal padding (`16px` at `<=640px`).

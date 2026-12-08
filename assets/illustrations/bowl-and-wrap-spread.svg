@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130" width="220" height="130" fill="none">
+  <!-- Wooden Tray Backdrop -->
+  <rect x="8" y="10" width="204" height="110" rx="16" fill="#264B37" stroke="#352018" stroke-width="4"/>
+  <!-- Paneer Steak Bowl -->
+  <circle cx="68" cy="66" r="42" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <circle cx="68" cy="66" r="33" fill="#F4E4BE" stroke="#352018" stroke-width="2.5"/>
+  <rect x="46" y="48" width="24" height="11" rx="2" transform="rotate(-18 46 48)" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+  <rect x="52" y="62" width="24" height="11" rx="2" transform="rotate(-18 52 62)" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+  <circle cx="82" cy="54" r="7" fill="#A32926" stroke="#352018" stroke-width="2"/>
+  <circle cx="80" cy="76" r="8" fill="#264B37" stroke="#352018" stroke-width="2"/>
+  <!-- Halved Falafel Wrap -->
+  <g transform="translate(124, 34) rotate(16)">
+    <rect x="0" y="0" width="54" height="32" rx="14" fill="#FAF2DC" stroke="#352018" stroke-width="3.5"/>
+    <circle cx="14" cy="16" r="9" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+    <circle cx="32" cy="16" r="8" fill="#A32926" stroke="#352018" stroke-width="2.5"/>
+  </g>
+  <!-- Mini Cranberry Espresso -->
+  <circle cx="170" cy="88" r="20" fill="#A32926" stroke="#352018" stroke-width="3.5"/>
+  <circle cx="170" cy="88" r="12" fill="#352018" stroke="#FAF2DC" stroke-width="2"/>
+  <circle cx="170" cy="88" r="5" fill="#DDA72C"/>
+</svg>

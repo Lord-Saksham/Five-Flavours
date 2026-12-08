@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <circle cx="60" cy="60" r="58" fill="#0E0B09" stroke="#DDA72C" stroke-width="3"/>
+  <!-- Botanical Crescent Leaf Arc matching Five Flavours storefront emblem -->
+  <path d="M54 16 C28 24, 18 52, 26 78 C32 95, 48 104, 62 104" stroke="#FAF2DC" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M40 26 C32 23, 28 29, 34 34 Z" fill="#FAF2DC"/>
+  <path d="M31 38 C22 36, 20 43, 27 47 Z" fill="#FAF2DC"/>
+  <path d="M26 52 C17 51, 16 59, 24 62 Z" fill="#FAF2DC"/>
+  <path d="M26 67 C18 69, 19 77, 27 77 Z" fill="#FAF2DC"/>
+  <path d="M32 82 C26 86, 29 93, 36 90 Z" fill="#FAF2DC"/>
+  <path d="M43 93 C39 99, 44 104, 49 99 Z" fill="#FAF2DC"/>
+  <!-- Stylized '5f' / 'FF' Café Monogram -->
+  <path d="M68 35 H49 L46 53 C52 49, 64 50, 66 60 C68 70, 58 78, 47 74" stroke="#FAF2DC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 36 C77 33, 72 40, 72 48 V86 M64 59 H82" stroke="#DDA72C" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="40" r="2.6" fill="#FAF2DC"/>
+</svg>

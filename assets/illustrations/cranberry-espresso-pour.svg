@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460" width="420" height="460" fill="none">
+  <!-- Bold Retro Starburst -->
+  <polygon points="210,58 242,120 308,92 296,162 368,184 318,236 364,296 294,306 298,374 234,342 198,402 172,336 106,362 122,294 56,282 104,228 60,168 128,158 122,90 186,120" fill="#DDA72C" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Sparkling Accent Stars & Coffee Beans -->
+  <path d="M78 120 L84 104 L90 120 L106 126 L90 132 L84 148 L78 132 L62 126 Z" fill="#FAF2DC" stroke="#352018" stroke-width="3"/>
+  <path d="M342 140 L347 128 L352 140 L364 145 L352 150 L347 162 L342 150 L330 145 Z" fill="#DDA72C" stroke="#352018" stroke-width="3"/>
+  <ellipse cx="64" cy="240" rx="14" ry="9" transform="rotate(-24 64 240)" fill="#352018" stroke="#FAF2DC" stroke-width="2.5"/>
+  <path d="M54 244 Q64 238 74 236" stroke="#FAF2DC" stroke-width="2"/>
+  <ellipse cx="358" cy="248" rx="14" ry="9" transform="rotate(22 358 248)" fill="#352018" stroke="#FAF2DC" stroke-width="2.5"/>
+  <path d="M348 244 Q358 248 368 252" stroke="#FAF2DC" stroke-width="2"/>
+
+  <!-- Pouring Espresso Shot Carafe (Top Tilted) -->
+  <g transform="translate(228, 72) rotate(32)">
+    <path d="M12 10 H68 L60 72 C59 80 21 80 20 72 Z" fill="#FAF2DC" stroke="#352018" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M66 22 H82 C88 22 88 52 78 52 H63" stroke="#352018" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M16 24 H64 L60 56 H20 Z" fill="#352018"/>
+    <ellipse cx="40" cy="24" rx="22" ry="5" fill="#DDA72C"/>
+  </g>
+
+  <!-- Rich Espresso Stream Pouring into Glass -->
+  <path d="M238 140 C225 180, 224 222, 222 260" stroke="#352018" stroke-width="11" stroke-linecap="round"/>
+  <path d="M238 140 C225 180, 224 222, 222 260" stroke="#DDA72C" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Tall Ribbed Cranberry Espresso Glass -->
+  <path d="M148 214 H272 L258 408 C257 420 163 420 162 408 Z" fill="#FAF2DC" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Ruby Cranberry Bottom Layer -->
+  <path d="M159 314 H261 L254 404 C253 412 167 412 166 404 Z" fill="#A32926"/>
+  <!-- Golden Espresso Crema Layer -->
+  <path d="M153 236 H267 L261 314 H159 Z" fill="#352018"/>
+  <path d="M153 236 H267 L265 258 C235 270 190 250 155 262 Z" fill="#DDA72C"/>
+  <!-- Ice Cubes & Cranberries -->
+  <rect x="172" y="252" width="28" height="28" rx="4" transform="rotate(-12 172 252)" fill="#FAF2DC" stroke="#352018" stroke-width="3.5"/>
+  <rect x="218" y="246" width="28" height="28" rx="4" transform="rotate(14 218 246)" fill="#FAF2DC" stroke="#352018" stroke-width="3.5"/>
+  <circle cx="188" cy="368" r="10" fill="#FAF2DC" opacity="0.28"/>
+  <circle cx="222" cy="350" r="12" fill="#24140E" opacity="0.45"/>
+  <circle cx="204" cy="382" r="9" fill="#24140E" opacity="0.45"/>
+  <!-- Ribbed Glass Vertical Lines -->
+  <line x1="184" y1="226" x2="188" y2="404" stroke="#352018" stroke-width="2.5" opacity="0.35"/>
+  <line x1="210" y1="226" x2="210" y2="406" stroke="#352018" stroke-width="2.5" opacity="0.35"/>
+  <line x1="236" y1="226" x2="232" y2="404" stroke="#352018" stroke-width="2.5" opacity="0.35"/>
+
+  <!-- Rosemary Sprig Garnish -->
+  <path d="M240 226 C248 192 262 162 276 140" stroke="#264B37" stroke-width="5" stroke-linecap="round"/>
+  <path d="M248 200 L236 188 M254 182 L242 170 M262 166 L252 154 M252 194 L268 188 M260 176 L276 172" stroke="#264B37" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Coaster Base -->
+  <ellipse cx="210" cy="422" rx="84" ry="14" fill="#264B37" stroke="#352018" stroke-width="5"/>
+</svg>

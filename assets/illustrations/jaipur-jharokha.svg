@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" fill="none">
+  <rect width="360" height="360" fill="#F4E4BE"/>
+  <!-- Warm Sun Halo -->
+  <circle cx="180" cy="144" r="96" fill="#DDA72C" stroke="#352018" stroke-width="5"/>
+  <!-- Jaipur Pink City Hawa-Mahal Inspired Facade -->
+  <rect x="64" y="138" width="232" height="190" fill="#A32926" stroke="#352018" stroke-width="5"/>
+  <path d="M104 138 V96 L142 74 L180 48 L218 74 L256 96 V138 Z" fill="#A32926" stroke="#352018" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Top Chhatri Dome -->
+  <path d="M160 48 C160 28 200 28 200 48 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <line x1="180" y1="16" x2="180" y2="30" stroke="#352018" stroke-width="4"/>
+  <!-- Jharokha Arched Windows Row 1 -->
+  <path d="M88 214 V178 Q106 158 124 178 V214 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <path d="M160 214 V172 Q180 150 200 172 V214 Z" fill="#DDA72C" stroke="#352018" stroke-width="4"/>
+  <path d="M236 214 V178 Q254 158 272 178 V214 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <!-- Grand Central Entrance Arch -->
+  <path d="M138 328 V254 Q180 222 222 254 V328 Z" fill="#264B37" stroke="#352018" stroke-width="5"/>
+  <path d="M84 328 V262 Q102 244 120 262 V328 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <path d="M240 328 V262 Q258 244 276 262 V328 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <!-- Ground Plinth -->
+  <rect x="34" y="324" width="292" height="18" fill="#352018"/>
+</svg>
